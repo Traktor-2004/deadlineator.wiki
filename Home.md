@@ -3,16 +3,14 @@
 > Учебный планер задач: от идеи до проверенного результата.
 
 ## Навигация
-
 - [Продукт](Product)
-- [Быстрый старт](Getting-started)
+- [Быстрый старт](Getting‐started)
 - [Архитектура](Architecture)
-- [Работа команды](Team-work)
-- [CI и CD](CI-CD)
+- [Работа команды](Team‐work)
+- [CI и CD](CI‐CD)
 - [Словарь](Glossary)
 
 ## Поток задачи
-
 | Состояние | Действие |
 | --- | --- |
 | Бэклог | Уточняем цель и критерии готовности |
@@ -29,10 +27,8 @@ flowchart LR
 ```
 
 ## Запуск
-
 ```powershell
 py -3 scripts/seed_demo_data.py
 py -3 src/server.py
 ```
-
 После запуска откройте http://127.0.0.1:8000. Исходный код и планы находятся в [репозитории](https://github.com/Traktor-2004/deadlineator), задачи — в [Issues](https://github.com/Traktor-2004/deadlineator/issues).
